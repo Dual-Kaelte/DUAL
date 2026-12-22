@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>DUAL Traun: Kontakt, Service &amp; Terminverfügbarkeit</title>
+    <title>DUAL Traun: Kontakt, Anfrage &amp; Termine</title>
     <meta
       name="description"
-      content="Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Telefon, E-Mail und Terminstatus bei DUAL. Die Online-Terminvereinbarung ist derzeit geschlossen."
+      content="Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Anfrage und Terminwunsch online senden, Telefon und E-Mail von DUAL."
     />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#102f3d" />
@@ -22,11 +22,11 @@
     <meta property="og:site_name" content="DUAL Kälte- und Klimatechnik" />
     <meta
       property="og:title"
-      content="DUAL Traun: Kontakt, Service &amp; Terminverfügbarkeit"
+      content="DUAL Traun: Kontakt, Anfrage &amp; Termine"
     />
     <meta
       property="og:description"
-      content="Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Telefon, E-Mail und Terminstatus bei DUAL. Die Online-Terminvereinbarung ist derzeit geschlossen."
+      content="Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Anfrage und Terminwunsch online senden, Telefon und E-Mail von DUAL."
     />
     <meta property="og:url" content="https://dual-kaelte.at/termin.html" />
     <meta
@@ -42,11 +42,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="DUAL Traun: Kontakt, Service &amp; Terminverfügbarkeit"
+      content="DUAL Traun: Kontakt, Anfrage &amp; Termine"
     />
     <meta
       name="twitter:description"
-      content="Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Telefon, E-Mail und Terminstatus bei DUAL. Die Online-Terminvereinbarung ist derzeit geschlossen."
+      content="Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Anfrage und Terminwunsch online senden, Telefon und E-Mail von DUAL."
     />
     <meta
       name="twitter:image"
@@ -112,8 +112,8 @@
             "@type": "WebPage",
             "@id": "https://dual-kaelte.at/termin.html#seite",
             "url": "https://dual-kaelte.at/termin.html",
-            "name": "DUAL Traun: Kontakt, Service & Terminverfügbarkeit",
-            "description": "Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Telefon, E-Mail und Terminstatus bei DUAL. Die Online-Terminvereinbarung ist derzeit geschlossen.",
+            "name": "DUAL Traun: Kontakt, Anfrage & Termine",
+            "description": "Kontakt für Kälte- und Klimaanlagen in Traun und im Raum Linz: Anfrage und Terminwunsch online senden, Telefon und E-Mail von DUAL.",
             "inLanguage": "de-AT",
             "isPartOf": {
               "@id": "https://dual-kaelte.at/#website"
@@ -147,6 +147,7 @@
       }
     </script>
     <script src="js/site.js" defer></script>
+    <script src="js/anfrage.js" defer></script>
   </head>
   <body class="page-termin">
     <a class="skip-link" href="#inhalt">Zum Inhalt</a>
@@ -194,9 +195,25 @@
         >
           <a href="index.html">Startseite</a
           ><a href="leistungen.html">Leistungen</a
-          ><a href="produkte.html">Produkte</a
+          ><div class="nav-group">
+            <a href="ilsa-produkte.html">Produkte</a
+            ><button
+              type="button"
+              class="nav-sub-toggle"
+              aria-expanded="false"
+              aria-controls="untermenue-produkte"
+              aria-label="Untermenü Produkte"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="nav-submenu" id="untermenue-produkte">
+              <a href="ilsa-produkte.html">Ilsa Produkte</a
+              ><a href="produkte.html">Einschiebekühlpulte</a>
+            </div>
+          </div
+          ><a href="partner.html">Partner</a
           ><a href="ueber-uns.html">Über DUAL</a
-          ><a class="button button-small" href="termin.html" aria-current="page"
+          ><a class="button button-small" href="termin.html"
             >Kontakt &amp; Termine
             <span aria-hidden="true"
               ><svg
@@ -228,71 +245,128 @@
               ><span aria-hidden="true">/</span
               ><span aria-current="page">Kontakt &amp; Termine</span>
             </nav>
-            <p class="eyebrow">Für Traun und den Raum Linz</p>
-            <h1>Kontakt zu DUAL.<br /><span>In Traun.</span></h1>
+            <h1>Kontakt</h1>
             <p class="lead">
-              Hier finden Sie unsere Kontaktdaten und den aktuellen Stand zur
-              Terminvereinbarung.
+              Anfrage oder Terminwunsch online senden, oder direkt per
+              Telefon und E-Mail.
             </p>
           </div>
         </div>
       </section>
       <section class="section">
         <div class="container contact-layout">
-          <article class="availability-card">
-            <p class="eyebrow">
-              <span class="note-mark" aria-hidden="true">i</span> Aktuelle
-              Terminverfügbarkeit
-            </p>
-            <h2>Online-Termine<br />derzeit geschlossen.</h2>
+          <article class="availability-card inquiry-card" id="anfrage" aria-labelledby="anfrage-titel">
+            <h2 id="anfrage-titel">Anfrage &amp; Terminwunsch</h2>
             <p>
-              Wir bedanken uns für Ihr Interesse an den Leistungen der DUAL
-              Kälte- und Klimatechnik GmbH.
+              Schicken Sie uns Ihre Anfrage zu einem Produkt, einer Montage,
+              Wartung oder Reparatur. Wir melden uns, um Details und einen
+              Termin abzustimmen.
             </p>
-            <p>
-              Aufgrund der hohen Nachfrage sind unsere Kapazitäten für
-              Kundentermine derzeit vollständig ausgelastet. Um Ihnen weiterhin
-              die gewohnte Qualität und Sorgfalt bei jedem Einsatz garantieren
-              zu können, nehmen wir bis auf Weiteres keine neuen Terminanfragen
-              über unsere Online-Buchung entgegen.
-            </p>
-            <div class="date-callout">
-              <span>Laut aktueller Planung wieder ab</span
-              ><strong
-                ><time datetime="2027-02-01">1. Februar 2027</time></strong
-              ><span
-                >Die Terminvereinbarung bleibt bis zur erneuten Freigabe
-                geschlossen.</span
-              >
+            <form id="anfrage-form" class="inquiry-form" novalidate>
+              <div class="form-field">
+                <label for="f-anliegen">Anliegen <span class="req">(Pflicht)</span></label>
+                <select id="f-anliegen" name="anliegen" required aria-describedby="f-anliegen-err">
+                  <option value="">Bitte wählen</option>
+                  <option>Produktanfrage</option>
+                  <option>Installation</option>
+                  <option>Wartung</option>
+                  <option>Reparatur / Störung</option>
+                  <option>Beratung</option>
+                </select>
+                <p class="field-error" id="f-anliegen-err" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="f-produkt">Produkt</label>
+                <input id="f-produkt" name="produkt" type="text" maxlength="200" autocomplete="off" />
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-vorname">Vorname <span class="req">(Pflicht)</span></label>
+                  <input id="f-vorname" name="vorname" type="text" required autocomplete="given-name" aria-describedby="f-vorname-err" />
+                  <p class="field-error" id="f-vorname-err" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="f-nachname">Nachname <span class="req">(Pflicht)</span></label>
+                  <input id="f-nachname" name="nachname" type="text" required autocomplete="family-name" aria-describedby="f-nachname-err" />
+                  <p class="field-error" id="f-nachname-err" hidden></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-telefon">Telefon <span class="req">(Pflicht)</span></label>
+                  <input id="f-telefon" name="telefon" type="tel" required autocomplete="tel" aria-describedby="f-telefon-err" />
+                  <p class="field-error" id="f-telefon-err" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="f-email">E-Mail <span class="req">(Pflicht)</span></label>
+                  <input id="f-email" name="email" type="email" required autocomplete="email" aria-describedby="f-email-err" />
+                  <p class="field-error" id="f-email-err" hidden></p>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="f-adresse">Einsatzort / Adresse <span class="req">(Pflicht)</span></label>
+                <input id="f-adresse" name="adresse" type="text" required autocomplete="street-address" aria-describedby="f-adresse-err" />
+                <p class="field-error" id="f-adresse-err" hidden></p>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="f-objekttyp">Objekttyp</label>
+                  <select id="f-objekttyp" name="objekttyp">
+                    <option value="">Bitte wählen</option>
+                    <option>Privatwohnung / Haus</option>
+                    <option>Büro / Gewerbe</option>
+                    <option>Gastronomie / Restaurant</option>
+                    <option>Supermarkt / Handel</option>
+                    <option>Sonstiges</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="f-datum">Wunschtermin</label>
+                  <input id="f-datum" name="datum" type="date" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="f-nachricht">Nachricht</label>
+                <textarea id="f-nachricht" name="nachricht" maxlength="2000" rows="5"></textarea>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="f-website">Website</label>
+                <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="form-check">
+                <input id="f-datenschutz" name="datenschutz" type="checkbox" required aria-describedby="f-datenschutz-err" />
+                <label for="f-datenschutz">
+                  Ich habe die <a href="datenschutz.html#anfrageformular">Datenschutzinformationen</a>
+                  gelesen. Meine Angaben werden zur Bearbeitung der Anfrage verwendet.
+                  <span class="req">(Pflicht)</span>
+                </label>
+              </div>
+              <p class="field-error" id="f-datenschutz-err" hidden></p>
+              <button type="submit" class="button">Anfrage senden</button>
+              <p class="form-status" id="anfrage-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="form-success" id="anfrage-ok" tabindex="-1" hidden>
+              <h3>Danke, Ihre Anfrage ist bei uns.</h3>
+              <p>
+                Ihre Referenz: <strong id="anfrage-ref"></strong>. Wir melden
+                uns telefonisch oder per E-Mail.
+              </p>
+            </div>
+            <div class="form-error-box" id="anfrage-fehler" tabindex="-1" hidden>
+              <p>
+                Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie
+                es erneut, schreiben Sie an
+                <a href="mailto:office@dual-kaelte.at">office@dual-kaelte.at</a>
+                oder rufen Sie uns an:
+                <a href="tel:+436602826586">+43 660 2826586</a>.
+              </p>
             </div>
             <p>
-              Für dringende Anliegen oder akute Störungen stehen wir Ihnen
-              selbstverständlich weiterhin über unseren Notdienst zur Verfügung.
-              Wir bitten um Ihr Verständnis und bedanken uns herzlich für Ihre
-              Geduld.
+              Bei einer Störung erreichen Sie unseren Notdienst jederzeit
+              telefonisch.
             </p>
-            <a href="leistungen.html" class="text-link"
-              ><span class="icon-text"
-                >In der Zwischenzeit: Leistungen entdecken
-                <svg
-                  class="ui-icon"
-                  data-icon="arrow-right"
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewbox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.75"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path d="M4 12h16m-7-7 7 7-7 7"></path></svg></span
-            ></a>
             <p>
-              Informationen vor Ihrer Anfrage:
+              Vor Ihrer Anfrage:
               <a href="klimaanlagen-traun-linz.html"
                 >Klimaanlagen planen, installieren und nachrüsten</a
               >.
@@ -322,7 +396,7 @@
             </div>
             <div class="emergency-card">
               <p class="eyebrow">Akute Störung?</p>
-              <h3>Wir sind erreichbar.</h3>
+              <h3>Rufen Sie uns an</h3>
               <p>Bei einem Ausfall rufen Sie uns bitte direkt an.</p>
               <a class="button" href="tel:+436602826586"
                 ><span class="icon-text"
@@ -356,14 +430,16 @@
             >DUAL<span>KÄLTE &amp; KLIMA</span></a
           >
           <p>
-            Zwei Fachbereiche.<br />Ein Ansprechpartner.<br />In Traun und im
-            Raum Linz.
+            Kälte- und Klimatechnik aus Traun für Traun und den Raum
+            Linz.
           </p>
         </div>
         <div>
           <h2>Entdecken</h2>
           <a href="leistungen.html">Unsere Leistungen</a
+          ><a href="ilsa-produkte.html">Ilsa Produkte</a
           ><a href="produkte.html">Einschiebekühlpulte</a
+          ><a href="partner.html">Partner</a
           ><a href="ueber-uns.html">Über DUAL</a
           ><a href="termin.html">Kontakt &amp; Termine</a>
         </div>

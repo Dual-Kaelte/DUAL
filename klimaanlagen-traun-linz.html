@@ -6,7 +6,7 @@
     <title>Klimaanlage installieren in Traun &amp; Linz | DUAL</title>
     <meta
       name="description"
-      content="Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und Terminverfügbarkeit."
+      content="Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und nimmt Anfragen online entgegen."
     />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#102f3d" />
@@ -29,7 +29,7 @@
     />
     <meta
       property="og:description"
-      content="Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und Terminverfügbarkeit."
+      content="Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und nimmt Anfragen online entgegen."
     />
     <meta
       property="og:url"
@@ -52,7 +52,7 @@
     />
     <meta
       name="twitter:description"
-      content="Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und Terminverfügbarkeit."
+      content="Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und nimmt Anfragen online entgegen."
     />
     <meta
       name="twitter:image"
@@ -119,7 +119,7 @@
             "@id": "https://dual-kaelte.at/klimaanlagen-traun-linz.html#seite",
             "url": "https://dual-kaelte.at/klimaanlagen-traun-linz.html",
             "name": "Klimaanlage installieren in Traun & Linz | DUAL",
-            "description": "Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und Terminverfügbarkeit.",
+            "description": "Klimaanlagen in Traun und Linz: Split und Multi-Split, Montage, Nachrüstung, Kostenfaktoren und Wartung. DUAL erklärt die Planung und nimmt Anfragen online entgegen.",
             "inLanguage": "de-AT",
             "isPartOf": {
               "@id": "https://dual-kaelte.at/#website"
@@ -228,8 +228,24 @@
           aria-label="Hauptnavigation"
         >
           <a href="index.html">Startseite</a
-          ><a href="leistungen.html" aria-current="true">Leistungen</a
-          ><a href="produkte.html">Produkte</a
+          ><a href="leistungen.html">Leistungen</a
+          ><div class="nav-group">
+            <a href="ilsa-produkte.html">Produkte</a
+            ><button
+              type="button"
+              class="nav-sub-toggle"
+              aria-expanded="false"
+              aria-controls="untermenue-produkte"
+              aria-label="Untermenü Produkte"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div class="nav-submenu" id="untermenue-produkte">
+              <a href="ilsa-produkte.html">Ilsa Produkte</a
+              ><a href="produkte.html">Einschiebekühlpulte</a>
+            </div>
+          </div
+          ><a href="partner.html">Partner</a
           ><a href="ueber-uns.html">Über DUAL</a
           ><a class="button button-small" href="termin.html"
             >Kontakt &amp; Termine
@@ -509,11 +525,9 @@
                 Bedienung, Filterpflege und Wartung.
               </p>
               <p>
-                Die Online-Terminvereinbarung ist derzeit geschlossen; laut
-                bestehender Planung sind wieder Termine ab
-                <strong>1. Februar 2027</strong> vorgesehen. Eine konkrete
-                Zusage erfolgt persönlich. Den aktuellen Stand finden Sie unter
-                <a href="termin.html">Kontakt und Terminverfügbarkeit</a>.
+                Ihren Terminwunsch können Sie über das
+                <a href="termin.html#anfrage">Anfrageformular</a> senden. Eine
+                konkrete Zusage erfolgt persönlich.
               </p>
             </section>
             <section id="kosten">
@@ -686,8 +700,9 @@
                 Hilfreich sind Projektort, Gebäudetyp, Raumanzahl und ungefähre
                 Raumgrößen, Angaben zu einer vorhandenen Anlage sowie Fotos
                 möglicher Montageorte. Senden Sie nur Informationen, die für die
-                Einschätzung benötigt werden. Kontakt und aktuelle Kapazität
-                finden Sie auf unserer <a href="termin.html">Kontaktseite</a>.
+                Einschätzung benötigt werden. Das
+                <a href="termin.html#anfrage">Anfrageformular</a> finden Sie auf
+                unserer Kontaktseite.
               </p>
             </details>
           </div>
@@ -705,10 +720,9 @@
               ><br />Geschäftszeiten: Montag bis Freitag, 07:30–16:30 Uhr.
             </p>
             <p>
-              Die Online-Terminvereinbarung bleibt derzeit geschlossen.
-              Informieren Sie sich über die
-              <a href="termin.html">aktuelle Terminverfügbarkeit</a> und klären
-              Sie Ihr Vorhaben persönlich.
+              Schicken Sie uns Ihr Vorhaben über das
+              <a href="termin.html#anfrage">Anfrageformular</a>, oder rufen Sie
+              uns an.
             </p>
             <p>
               Weiterführende Grundlagen:
@@ -743,14 +757,16 @@
             >DUAL<span>KÄLTE &amp; KLIMA</span></a
           >
           <p>
-            Zwei Fachbereiche.<br />Ein Ansprechpartner.<br />In Traun und im
-            Raum Linz.
+            Kälte- und Klimatechnik aus Traun für Traun und den Raum
+            Linz.
           </p>
         </div>
         <div>
           <h2>Entdecken</h2>
           <a href="leistungen.html">Unsere Leistungen</a
+          ><a href="ilsa-produkte.html">Ilsa Produkte</a
           ><a href="produkte.html">Einschiebekühlpulte</a
+          ><a href="partner.html">Partner</a
           ><a href="ueber-uns.html">Über DUAL</a
           ><a href="termin.html">Kontakt &amp; Termine</a>
         </div>

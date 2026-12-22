@@ -1,0 +1,9 @@
+# GitHub Pages (Jekyll): Arbeitsdateien und Originalbilder nicht öffentlich ausliefern.
+# Die Website selbst nutzt nur die HTML-Seiten, css/, js/, assets/ und favicon.png.
+exclude:
+  - README.md
+  - SEO-REPORT.md
+  - ICON-REPORT.md
+  - package.json
+  - tools/
+  - Bilder/

@@ -29,10 +29,45 @@
     document.addEventListener("click", (event) => {
       if (!event.target.closest(".site-header")) setOpen(false);
     });
+    // Gegenstück zu @media (max-width: 760px) in css/style.css: beide Werte gemeinsam ändern.
     window
       .matchMedia("(min-width: 761px)")
       .addEventListener("change", () => setOpen(false));
   }
+  document.querySelectorAll(".nav-group").forEach((group) => {
+    const button = group.querySelector(".nav-sub-toggle");
+    if (!button) return;
+    const setSub = (open) => {
+      group.classList.toggle("is-open", open);
+      button.setAttribute("aria-expanded", String(open));
+    };
+    button.addEventListener("click", () => {
+      group.classList.remove("is-dismissed");
+      setSub(button.getAttribute("aria-expanded") !== "true");
+    });
+    group.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      // Escape also hides a hover-opened submenu (WCAG 1.4.13).
+      group.classList.add("is-dismissed");
+      if (group.classList.contains("is-open")) {
+        event.stopPropagation();
+        setSub(false);
+        button.focus();
+      }
+    });
+    group.addEventListener("mouseleave", () =>
+      group.classList.remove("is-dismissed"),
+    );
+    group.addEventListener("focusout", (event) => {
+      if (!group.contains(event.relatedTarget)) setSub(false);
+    });
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape")
+      document
+        .querySelectorAll(".nav-group:hover")
+        .forEach((group) => group.classList.add("is-dismissed"));
+  });
   document
     .querySelectorAll(".product-gallery")
     .forEach((gallery, galleryIndex) => {

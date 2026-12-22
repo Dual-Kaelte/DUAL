@@ -280,7 +280,10 @@ a:hover {
   font-style: normal;
 }
 .privacy-paper a,
-.catalog-note a {
+.catalog-note a,
+.section-sub a,
+.leistung-text p a,
+.value-card a {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -2146,4 +2149,555 @@ details a {
 }
 .tiny-cross .ui-icon {
   display: block;
+}
+/* Navigation: Untermenü Produkte */
+.nav-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.nav-group > a {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding-block: 18px;
+  position: relative;
+}
+.nav-group.is-current > a:after {
+  content: "";
+  position: absolute;
+  bottom: 9px;
+  left: 0;
+  width: 20px;
+  height: 2px;
+  background: var(--blue);
+}
+.nav-sub-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+.nav-sub-toggle svg {
+  transition: transform 0.2s;
+}
+.nav-group.is-open .nav-sub-toggle svg {
+  transform: rotate(180deg);
+}
+.nav-submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -16px;
+  min-width: 240px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 12px 30px rgba(16, 47, 61, 0.12);
+  z-index: 40;
+}
+.nav-group:not(.is-dismissed):hover .nav-submenu,
+.nav-group.is-open .nav-submenu,
+html:not(.js) .nav-group:focus-within .nav-submenu {
+  display: block;
+}
+.nav-submenu a {
+  display: block;
+  padding: 12px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: var(--radius);
+}
+.nav-submenu a:hover,
+.nav-submenu a:focus-visible {
+  background: var(--blue-light);
+}
+.nav-submenu a[aria-current="page"] {
+  color: var(--blue);
+}
+/* Ilsa-Produkte */
+.ilsa-about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.ilsa-about-grid p + p {
+  margin-top: 16px;
+}
+.ilsa-facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.ilsa-facts li {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+.ilsa-facts strong {
+  display: block;
+  font-size: 1.5rem;
+  color: var(--navy);
+}
+.product-note {
+  margin-top: 18px;
+  font-size: 0.85rem;
+}
+.product-section {
+  padding-block: 0 72px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.product-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 2px 10px rgba(16, 47, 61, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+}
+.product-card > img,
+.product-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  padding: 16px;
+  background: #fff;
+}
+.product-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--paper);
+  color: var(--text-light);
+  font-size: 0.85rem;
+}
+.product-body {
+  padding: 4px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 12px;
+  flex: 1;
+}
+.product-body .eyebrow {
+  font-size: 0.62rem;
+  margin-bottom: 0;
+}
+.product-body h3 {
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+.product-body h3 span {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--blue);
+}
+.product-body > p:not(.eyebrow) {
+  font-size: 0.85rem;
+}
+.product-body .product-size {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+.product-size span {
+  font-weight: 400;
+  color: var(--text-light);
+}
+.product-specs {
+  width: 100%;
+}
+.product-specs summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--blue);
+}
+.product-body .button {
+  margin-top: auto;
+}
+/* Partner */
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.partner-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.partner-logo {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  background: var(--paper);
+  border-radius: var(--radius);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+.partner-logo img {
+  max-width: 70%;
+  max-height: 80px;
+  object-fit: contain;
+}
+.partner-card h3 {
+  font-size: 1.3rem;
+}
+@media (max-width: 1100px) {
+  .product-grid,
+  .partner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ilsa-about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .product-grid,
+  .partner-grid {
+    grid-template-columns: 1fr;
+  }
+  .js .primary-nav .nav-group {
+    display: block;
+    border-bottom: 1px solid var(--line);
+  }
+  .js .primary-nav .nav-group > a {
+    display: block;
+    padding: 12px;
+    font-size: 0.95rem;
+    min-height: 48px;
+  }
+  .js .primary-nav .nav-group.is-current > a:after,
+  .js .primary-nav .nav-sub-toggle {
+    display: none;
+  }
+  .js .primary-nav .nav-submenu {
+    display: block;
+    position: static;
+    min-width: 0;
+    padding: 0 0 8px 16px;
+    border: 0;
+    box-shadow: none;
+  }
+  .js .primary-nav .nav-submenu a {
+    padding: 10px 12px;
+    min-height: 44px;
+    font-size: 0.9rem;
+  }
+}
+/* Ilsa: Kategorie-Kacheln */
+.category-section {
+  padding-block: 72px;
+}
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.category-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 2px 10px rgba(16, 47, 61, 0.06);
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.category-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr); /* keep tall photos inside the strip */
+  gap: 4px;
+  height: 150px;
+  padding: 16px 16px 0;
+}
+.category-strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.category-body {
+  padding: 20px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+  flex: 1;
+}
+.category-body h3 {
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+.category-body p {
+  font-size: 0.85rem;
+}
+.category-body .button {
+  margin-top: auto;
+}
+/* Ilsa: Variantenliste (statt Tabelle, kein seitliches Scrollen) */
+.product-specs summary {
+  padding-block: 12px;
+}
+.product-specs summary:after {
+  top: 9px;
+}
+.product-specs .variant-legend {
+  padding: 0 0 8px;
+  font-size: 0.75rem;
+  color: var(--text-light);
+}
+.variant-list {
+  list-style: none;
+  margin: 0 0 4px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.variant-list li {
+  padding: 10px 14px;
+}
+.variant-list li + li {
+  border-top: 1px solid var(--line);
+}
+.variant-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--navy);
+}
+.variant-cap {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  text-align: right;
+}
+.variant-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+.variant-temp {
+  background: var(--blue-light);
+  color: var(--blue);
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+/* Partner: Gruppen */
+.partner-group {
+  margin-bottom: 28px;
+}
+.partner-grid + .partner-group {
+  margin-top: 64px;
+}
+@media (max-width: 1100px) {
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  .category-strip {
+    height: 130px;
+  }
+}
+/* Ilsa: Kategorie-Seiten */
+.category-page {
+  padding-top: 56px;
+}
+.category-page .product-note {
+  margin: -8px 0 24px;
+}
+.category-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.category-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* Anfrageformular (termin.html) */
+.inquiry-card > p + p,
+.inquiry-card > div + p {
+  margin-top: 16px;
+}
+.inquiry-form {
+  display: grid;
+  gap: 18px;
+  margin: 28px 0;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.form-field label,
+.form-check label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+.req {
+  font-weight: 400;
+  color: var(--text-light);
+}
+.inquiry-form input:not([type="checkbox"]),
+.inquiry-form select,
+.inquiry-form textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid var(--gray-400);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--text);
+  font-size: 1rem;
+}
+.inquiry-form textarea {
+  min-height: 128px;
+  resize: vertical;
+}
+.inquiry-form input:focus-visible,
+.inquiry-form select:focus-visible,
+.inquiry-form textarea:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+  border-color: var(--blue);
+}
+.inquiry-form [aria-invalid="true"] {
+  border-color: var(--red);
+}
+.field-error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--red);
+}
+.form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.form-check input {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--blue);
+}
+.form-check label {
+  font-weight: 400;
+  color: var(--text);
+}
+.form-check a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.inquiry-form .button {
+  justify-self: start;
+}
+.inquiry-form .button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+.form-status:empty {
+  display: none;
+}
+.form-status {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--navy);
+}
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-success,
+.form-error-box {
+  margin: 28px 0;
+  padding: 20px 22px;
+  border-radius: var(--radius-lg);
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.form-error-box {
+  border-color: var(--red);
+  background: var(--red-light);
+}
+.form-error-box p {
+  color: var(--text);
+}
+.form-error-box a,
+.form-success a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.form-success h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+@media (max-width: 760px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
 }
